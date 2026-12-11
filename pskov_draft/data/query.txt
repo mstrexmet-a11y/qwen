@@ -1,14 +1,14 @@
-[out:json][timeout:120];
+[out:json][timeout:300];
 (
-  way["highway"](57.8060,28.3200,57.8290,28.3480);
-  way["building"](57.8060,28.3200,57.8290,28.3480);
-  way["natural"="water"](57.8060,28.3200,57.8290,28.3480);
-  way["waterway"](57.8060,28.3200,57.8290,28.3480);
-  way["landuse"](57.8060,28.3200,57.8290,28.3480);
-  way["leisure"]["leisure"!~"pitch|playground"](57.8060,28.3200,57.8290,28.3480);
-  way["amenity"="place_of_worship"](57.8060,28.3200,57.8290,28.3480);
-  way["place_of_worship"](57.8060,28.3200,57.8290,28.3480);
-  node["highway"="traffic_signals"](57.8060,28.3200,57.8290,28.3480);
+  way["highway"](57.8040,28.2900,57.8310,28.3560);
+  way["building"](57.8040,28.2900,57.8310,28.3560);
+  way["natural"="water"](57.8040,28.2900,57.8310,28.3560);
+  way["waterway"](57.8040,28.2900,57.8310,28.3560);
+  way["landuse"](57.8040,28.2900,57.8310,28.3560);
+  way["leisure"]["leisure"!~"pitch|playground"](57.8040,28.2900,57.8310,28.3560);
+  way["amenity"="place_of_worship"](57.8040,28.2900,57.8310,28.3560);
+  way["place_of_worship"](57.8040,28.2900,57.8310,28.3560);
+  node["highway"="traffic_signals"](57.8040,28.2900,57.8310,28.3560);
 );
 out body;
 >;

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (1814354 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="246245234" visible="true" version="7" changeset="4922746" timestamp="2010-06-06T21:03:08Z" user="Zverik" uid="290271" lat="57.8125014" lon="28.3076686"/>
+ <node id="246245507" visible="true" version="13" changeset="5086436" timestamp="2010-06-27T04:58:39Z" user="KekcuHa" uid="30590" lat="57.8141372" lon="28.3092042"/>
+ <node id="997657004" visible="true" version="1" changeset="6421776" timestamp="2010-11-21T11:56:45Z" user="Zverik" uid="290271" lat="57.8131622" lon="28.3082889"/>
+ <node id="1007991247" visible="true" version="1" changeset="6470898" timestamp="2010-11-27T15:57:04Z" user="gryphon" uid="313036" lat="57.8121967" lon="28.3073955"/>
+ <node id="1007992993" visible="true" version="1" changeset="6470898" timestamp="2010-11-27T15:57:40Z" user="gryphon" uid="313036" lat="57.8119498" lon="28.3071741">
+  <tag k="traffic_calming" v="bump"/>
+ </node>
+ <node id="1010772883" visible="true" version="2" changeset="124098121" timestamp="2022-07-26T13:55:02Z" user="fedoroff net" uid="13171883" lat="57.8122818" lon="28.3074730"/>
+ <node id="3103378003" visible="true" version="1" changeset="25761869" timestamp="2014-09-30T07:50:07Z" user="petrovnn" uid="2017050" lat="57.8124907" lon="28.3076590"/>
+ <way id="86856916" visible="true" version="17" changeset="187780565" timestamp="2026-08-21T08:06:09Z" user="Alexey_ND" uid="515330">
+  <nd ref="1007992993"/>
+  <nd ref="1007991247"/>
+  <nd ref="1010772883"/>
+  <nd ref="3103378003"/>
+  <nd ref="246245234"/>
+  <nd ref="997657004"/>
+  <nd ref="246245507"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="Народная улица"/>
+  <tag k="postal_code" v="180016"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+</osm>
