@@ -1,0 +1,15 @@
+[out:json][timeout:120];
+(
+  way["highway"](57.8060,28.3200,57.8290,28.3480);
+  way["building"](57.8060,28.3200,57.8290,28.3480);
+  way["natural"="water"](57.8060,28.3200,57.8290,28.3480);
+  way["waterway"](57.8060,28.3200,57.8290,28.3480);
+  way["landuse"](57.8060,28.3200,57.8290,28.3480);
+  way["leisure"]["leisure"!~"pitch|playground"](57.8060,28.3200,57.8290,28.3480);
+  way["amenity"="place_of_worship"](57.8060,28.3200,57.8290,28.3480);
+  way["place_of_worship"](57.8060,28.3200,57.8290,28.3480);
+  node["highway"="traffic_signals"](57.8060,28.3200,57.8290,28.3480);
+);
+out body;
+>;
+out skel qt;

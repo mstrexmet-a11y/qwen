@@ -1,0 +1,41 @@
+{
+ "origin_lat": 57.8169,
+ "origin_lon": 28.3345,
+ "units": "meters",
+ "axes": "X=east, Y=up, Z=south (Unity LH)",
+ "map_w": 2800.0,
+ "map_h": 2800.0,
+ "grid_n": 140,
+ "vertical_exaggeration": 1.0,
+ "min_elev": 27.0,
+ "max_elev": 60.75918905750458,
+ "n_buildings": 7873,
+ "n_roads": 2093,
+ "n_trees": 3666,
+ "landmarks": {
+  "Ploschad Lenina": [
+   -133.60266293204558,
+   -232.65353800042504
+  ],
+  "Okttyabrskaya ploshchad (u teatralnoy)": [
+   21.789809891240377,
+   -4.675842000447403
+  ],
+  "Ploschad Pobedy": [
+   306.3024704688394,
+   981.5509840000232
+  ],
+  "Narodnaya st. (north end)": [
+   -1624.8794642765208,
+   -505.8973640000046
+  ],
+  "Narodnaya st. (south end)": [
+   -1560.3934853990172,
+   425.65637799932335
+  ],
+  "Detsky park": [
+   157.39061321326508,
+   199.8452659995307
+  ]
+ }
+}
